@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>寻仙纪 - 游戏入口</title>
+    <link rel="stylesheet" href="css/gamecss.css">
+    <link rel="stylesheet" type="text/css" href="./chajian/tishikuang/style/dialog.css">
+    <script src="./chajian/tishikuang/javascript/zepto.min.js"></script>
+    <script type="text/javascript" src="./chajian/tishikuang/javascript/dialog.min.js"></script>
+</head>
+
+<body>
+<div class="main">
+    <div style="text-align: center;"><img src="images/11.jpg" width="280" height="200"></div><br/>
+    <div id="mainfont">
+        月冷千山江自碧，冰崖万丈无留意。<br/>
+        寻道只影莲花落，竹音寥落听新曲。<br/>
+        仙人听谁醉明月，踏浪踏风随燕去。<br/>
+        纪纲人伦心如桑，一醉红尘消百绪。<br/>
+        魔前扣首三千年，回首红尘不做仙。<br/>
+    </div>
+    <div class="login">
+        <form action="index.php" method="post">
+            <input type="text" name="username" placeholder="帐号" class="input" style="border: 1px solid #869e91;border-radius: 5px;"><br/>
+            <input type="password" name="userpass" placeholder="密码" class="input" style="border: 1px solid #869e91;border-radius: 5px;"><br/>
+            <p><input type="submit" name="submit" class="btn-login" value="登陆" style="background: #2d715f;"> <a href="reguser.php" id="btn" style="border: 1px solid #2d715f;border-radius: 5px;color: #2d715f;">注册</a></p>
+        </form>
+    </div>
+    <div class="fix">
+        <h2>更新内容:【武功秘籍】</h2>
+        <p>近期更新:【套装】【副本】<p>
+        <p>套装：增加属性。副本：独立boss</p>
+        <p>1.增加武功秘籍学习，秘籍获取方式保密。</p>
+        <p>2.30级开启天赋培养，加入闪避，幸运等等属性</p>
+        <p>3.活动兑换码：vip666888</p>
+        <h2>修复问题:</h2>
+        <p>1.武功消耗及叠加问题</p>
+        <p>2.boss成长问题</p>
+    </div>
+</div>
+
+<div class="footer">
+    <footer>
+        <script type="text/javascript" src="js/jquery-1.6.2.min.js"></script>
+        
+        <script>
+        function changetime(){
+        var ary = Array("星期日","星期一","星期二","星期三","星期四","星期五","星期六");
+        var Timehtml = document.getElementById('CurrentTime');
+        var date = new Date();
+        Timehtml.innerHTML = ''+date.toLocaleString()+' '+ary[date.getDay()];
+        }
+        </script>
+
+        <div id="CurrentTime" style="text-align: center;"></div>
+    </footer>
+</div>
+
+<script type="text/javascript">
+    // 页面加载完成后自动聚焦到用户名输入框
+    window.onload = function() {
+        document.querySelector('input[name="username"]').focus();
+        changetime();
+        setInterval(changetime,1000);
+    };
+</script>
+
+</body>
+
+</html>

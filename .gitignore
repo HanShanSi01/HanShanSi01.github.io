@@ -1,0 +1,49 @@
+# 环境文件 - 包含敏感信息
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+
+# 临时文件
+tmp/
+temp/
+
+# IDE 文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# 依赖包
+vendor/
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
+
+# 数据库文件
+数据库5.5-5.6====PHP5.6/
+*.sql
+
+# 备份文件
+*.bak
+
+# 测试文件
+test_*.php
+*_result.txt
+test_*.txt
+
+# phpMyAdmin - 不需要上传
+phpMyAdmin4.8.5/
+
+# 支付相关敏感文件
+pay/
+
+# 调试文件
+phpinfo.php
+
+# 其他敏感配置
+.uini
